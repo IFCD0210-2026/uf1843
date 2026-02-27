@@ -22,14 +22,14 @@
 //     }
 // }
 
-function menu(){
-    if( i == 1){
-        console.log("Has elegido inicio")
-    }else if(b == 2){
-        ("Has elegido productos")
-    }else if(c == 3){
-        console.log("Has elegido contacto")
-    }else{
-        console.log("Opcion no valida")
-    }
-}
+// function menu(){
+//     if( i == 1){
+//         console.log("Has elegido inicio")
+//     }else if(b == 2){
+//         ("Has elegido productos")
+//     }else if(c == 3){
+//         console.log("Has elegido contacto")
+//     }else{
+//         console.log("Opcion no valida")
+//     }
+// }
