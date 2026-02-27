@@ -12,7 +12,7 @@
 
 @layer components {
     .btn {
-        @apply m-4 p-1 rounded-full from-azul via-morado to-rosa bg-gradient-to-r;
+        @apply m-4 p-1 rounded-full bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 ;
     }
 
     .btn__span {
