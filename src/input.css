@@ -12,7 +12,7 @@
 
 @layer components {
     .btn {
-        @apply m-4 p-1 rounded-full from-azul via-morado to-rosa bg-gradient-to-r;
+        @apply m-4 p-1 rounded-full from-azul via-morado  bg-gradient-to-r;
     }
 
     .btn__span {
@@ -22,4 +22,4 @@
     .card {
         @apply w-80 bg-slate-200 rounded-2xl m-8 overflow-hidden shadow-2xl transition-transform duration-300 ease-in-out hover:scale-105;
     }
-}
+} 
